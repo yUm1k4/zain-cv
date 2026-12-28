@@ -1,505 +1,286 @@
-<!DOCTYPE html>
-    <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zainudin Abdullah - Full-Stack Software Engineer CV</title>
+  <meta name="description" content="Curriculum Vitae of Zainudin Abdullah (@yUm1k4), Full-Stack Software Engineer based in Indonesia. Over five years building web platforms, backend systems, and independent apps.">
+  <meta property="og:title" content="Zainudin Abdullah - Curriculum Vitae">
+  <meta property="og:description" content="Full-Stack Software Engineer · Freelance & Yumika Software · Indonesia.">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://yum1k4.github.io/zain-cv/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script defer src="assets/js/main.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#cv-main">Skip to CV content</a>
 
-        <!-- Favicon -->
-        <link rel="apple-touch-icon" sizes="57x57" href="assets/img/favicon/apple-icon-57x57.png">
-        <link rel="apple-touch-icon" sizes="60x60" href="assets/img/favicon/apple-icon-60x60.png">
-        <link rel="apple-touch-icon" sizes="72x72" href="assets/img/favicon/apple-icon-72x72.png">
-        <link rel="apple-touch-icon" sizes="76x76" href="assets/img/favicon/apple-icon-76x76.png">
-        <link rel="apple-touch-icon" sizes="114x114" href="assets/img/favicon/apple-icon-114x114.png">
-        <link rel="apple-touch-icon" sizes="120x120" href="assets/img/favicon/apple-icon-120x120.png">
-        <link rel="apple-touch-icon" sizes="144x144" href="assets/img/favicon/apple-icon-144x144.png">
-        <link rel="apple-touch-icon" sizes="152x152" href="assets/img/favicon/apple-icon-152x152.png">
-        <link rel="apple-touch-icon" sizes="180x180" href="assets/img/favicon/apple-icon-180x180.png">
-        <link rel="icon" type="image/png" sizes="192x192"  href="assets/img/favicon/android-icon-192x192.png">
-        <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
-        <link rel="icon" type="image/png" sizes="96x96" href="assets/img/favicon/favicon-96x96.png">
-        <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
-        <link rel="manifest" href="assets/img/favicon/manifest.json">
-        <meta name="msapplication-TileColor" content="#ffffff">
-        <meta name="msapplication-TileImage" content="assets/img/favicon/ms-icon-144x144.png">
-        <meta name="theme-color" content="#ffffff">
+  <header class="cv-toolbar" role="banner">
+    <div class="toolbar-inner">
+      <a class="brand" href="https://yum1k4.github.io/" aria-label="Back to Zainudin Abdullah portfolio">
+        <svg class="brand-mark" viewBox="0 0 32 32" width="24" height="24" aria-hidden="true">
+          <rect width="32" height="32" rx="7" fill="currentColor"/>
+          <path d="M5.5 10.5H14.5L5.5 21.5H14.5" fill="none" stroke="var(--bg)" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+          <path d="M17.5 21.5L21.75 10.5L26 21.5M18.9 18H24.6" fill="none" stroke="var(--bg)" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/>
+          <rect x="25.25" y="5.5" width="3.5" height="3.5" fill="var(--accent)"/>
+        </svg>
+        <span class="brand-text">Portfolio</span>
+      </a>
 
-        <!-- Site Name, Title, and Description to be displayed -->
-        <meta property="og:site_name" content="Zainudin Abdullah - CV Resume">
-        <meta property="og:title" content="Zainudin Abdullah - CV Resume">
-        <meta property="og:description" content="Seorang Web Developer yang berasal dari Indonesia. 'Web Developer' yang berorientasi pada detail, data dan terorganisir dengan pengalaman lebih dari 1 tahun dalam merancang dan mengembangkan aplikasi/dynamic web applications, dan kemampuan untuk bekerja dengan tim.">
+      <nav class="section-nav" aria-label="CV sections">
+        <a href="#summary">Summary</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#references">References</a>
+      </nav>
 
-        <!-- Image to display -->
-        <meta property="og:image" content="assets/img/zainimg.jpg">
-        <!-- No need to change anything here -->
-        <meta property="og:type" content="website" />
-        <meta property="og:image:type" content="image/jpeg">
-        <!-- Size of image. Any size up to 300. Anything above 300px will not work in WhatsApdiv->
-        <meta property="og:image:width" content="600">
-        <meta property="og:image:height" content="315">
-        <!-- Website to visit when clicked in fb or WhatsApp-->
-        <meta property="og:url" content="https://yum1k4.github.io/zain-cv">
+      <div class="toolbar-actions">
+        <button type="button" class="tool-btn" id="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
+          <svg class="tool-icon" id="theme-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <span class="tool-label" id="theme-label">Dark</span>
+        </button>
+        <button type="button" class="tool-btn print-btn" id="print-button">Print</button>
+        <a class="download-btn" href="assets/pdf/Zainudin Abdullah - CV Resume.pdf" download="Zainudin Abdullah - CV Resume.pdf">Download PDF</a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu">Menu</button>
+      </div>
+    </div>
+  </header>
 
-        <!--========== BOX ICONS ==========-->
-        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Mobile CV navigation">
+      <a href="#summary">Summary</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#references">References</a>
+      <a href="assets/pdf/Zainudin Abdullah - CV Resume.pdf" download="Zainudin Abdullah - CV Resume.pdf">Download PDF</a>
+      <a href="https://yum1k4.github.io/">Back to portfolio</a>
+    </nav>
+  </div>
 
-        <!--========== CSS ==========-->
-        <link rel="stylesheet" href="assets/css/styles.css">
+  <main id="cv-main" class="cv-page">
+    <article class="cv-sheet" id="area-cv" aria-label="Curriculum Vitae of Zainudin Abdullah">
+      <!-- CV Header -->
+      <header class="cv-header">
+        <div class="cv-identity">
+          <div class="cv-portrait-wrap">
+            <img
+              class="cv-portrait"
+              src="assets/img/zain-portrait.jpg"
+              alt="Portrait of Zainudin Abdullah"
+              width="800"
+              height="1000"
+              fetchpriority="high"
+            >
+          </div>
+          <div class="cv-title-block">
+            <p class="cv-kicker">Curriculum Vitae · Indonesia</p>
+            <h1 class="cv-name">Zainudin Abdullah</h1>
+            <p class="cv-role">Full-Stack Software Engineer · Freelance &amp; Yumika Software</p>
+          </div>
+        </div>
 
-        <title>Zainudin Abdullah - CV Resume</title>
-    </head>
-    <body >
-        <!--========== HEADER ==========-->
-        <header class="l-header" id="header">
-            <nav class="nav bd-container">
-                <a href="#" class="nav__logo">Zain</a>
+        <address class="cv-contact">
+          <a href="mailto:zaiabdullah99@gmail.com">zaiabdullah99@gmail.com</a>
+          <a href="https://yum1k4.github.io/" target="_blank" rel="noopener noreferrer">yum1k4.github.io</a>
+          <a href="https://github.com/yUm1k4" target="_blank" rel="noopener noreferrer">github.com/yUm1k4</a>
+          <a href="https://www.linkedin.com/in/yUm1k4" target="_blank" rel="noopener noreferrer">linkedin.com/in/yUm1k4</a>
+        </address>
+      </header>
 
-                <div class="nav__menu" id="nav-menu">
-                    <ul class="nav__list">
-                        <li class="nav__item">
-                            <a href="#home" class="nav__link active-link">
-                                <i class="bx nav__icon bx-home"></i>Home
-                            </a>
-                        </li>
+      <!-- Summary -->
+      <section class="cv-summary" id="summary" aria-labelledby="summary-heading">
+        <h2 id="summary-heading" class="cv-label">Profile</h2>
+        <p class="cv-summary-text">
+          Full-Stack Software Engineer with 5+ years delivering production web platforms, backend APIs, relational database workflows, and Linux server deployments across Indonesia. Spent four years at PT. Sentra Vidya Utama (SEVIMA) building academic systems serving 700+ universities nationwide. Now focused on end-to-end freelance software projects alongside privacy-first Android apps at Yumika Software.
+        </p>
+      </section>
 
-                        <li class="nav__item">
-                            <a href="#profile" class="nav__link">
-                                <i class="bx nav__icon bx-user"></i>Profile
-                            </a>
-                        </li>
+      <!-- Two-column CV Body -->
+      <div class="cv-body">
+        <!-- Left Column: Skills, Education, Certificates, Languages, References -->
+        <aside class="cv-sidebar">
+          <section class="cv-block" id="skills" aria-labelledby="skills-heading">
+            <h2 id="skills-heading" class="cv-label">Core Stack</h2>
 
-                        <li class="nav__item">
-                            <a href="#education" class="nav__link">
-                                <i class="bx nav__icon bx-book"></i>Education
-                            </a>
-                        </li>
+            <div class="skill-group">
+              <h3>Web &amp; Backend</h3>
+              <p>PHP, Laravel, Livewire, CodeIgniter, TypeScript, JavaScript, React, Node.js, Python, FastAPI, REST APIs</p>
+            </div>
 
-                        <li class="nav__item">
-                            <a href="#skills" class="nav__link">
-                                <i class="bx nav__icon bx-receipt"></i>Skills
-                            </a>
-                        </li>
+            <div class="skill-group">
+              <h3>Data, DevOps &amp; Systems</h3>
+              <p>PostgreSQL, MySQL, Redis, Docker, Nginx, Apache, GitHub Actions, GitLab CI, Git, Linux Server Administration</p>
+            </div>
 
-                        <li class="nav__item">
-                            <a href="#experience" class="nav__link">
-                                <i class="bx nav__icon bx-briefcase-alt"></i>Experience
-                            </a>
-                        </li>
+            <div class="skill-group">
+              <h3>Mobile</h3>
+              <p>Flutter, Dart, Android, SQLite, On-Device ML Kit OCR</p>
+            </div>
+          </section>
 
-                        <li class="nav__item">
-                            <a href="#certificates" class="nav__link">
-                                <i class="bx nav__icon bx-award"></i>Certificates
-                            </a>
-                        </li>
-                       
-                        <li class="nav__item">
-                            <a href="#references" class="nav__link">
-                                <i class="bx nav__icon bx-link-external"></i>References
-                            </a>
-                        </li>
-                    </ul>
-                </div>
+          <section class="cv-block" id="education" aria-labelledby="education-heading">
+            <h2 id="education-heading" class="cv-label">Education</h2>
 
-                <div class="nav__toggle" id="nav-toggle">
-                    <i class="bx bx-grid-alt"></i>
-                </div>
-            </nav>
-        </header>
+            <div class="edu-item">
+              <h3>B.Sc. Information Systems</h3>
+              <p class="edu-org">BINUS University Online Learning</p>
+              <p class="edu-meta">2021 to 2025 · GPA 3.78</p>
+            </div>
 
-        <main class="l-main bd-container">
-            <!-- All elements within this div, is generated in PDF -->
-            <div class="resume" id="area-cv">
-                <div class="resume__left">
-                    <!--========== HOME ==========-->
-                    <section class="home" id="home">
-                        <div class="home__container section bd-grid">
-                            <div class="home__data bd-grid">
-                                <img src="assets/img/zain-image.jpg" alt="" class="home__img">
-                                
-                                <h1 class="home__title">ZAINUDIN <b>ABDULLAH</b></h1>
-                                <h3 class="home__profession">Web Developer</h3>
-                            
-                                <div class="">
-                                    <a download="" href="assets/pdf/Zainudin Abdullah - CV Resume.pdf" class="home__button-movil">Download</a>
-                                </div>
-                            </div>
+            <div class="edu-item">
+              <h3>Software Engineering</h3>
+              <p class="edu-org">SMKN 2 Kota Bekasi</p>
+              <p class="edu-meta">2018 to 2021 · Exam Score 91.29</p>
+            </div>
+          </section>
 
-                            <div class="home__address bd-grid">
-                                <span class="home__information">
-                                    <i class="bx home__icon bx-phone"></i>+62 851 5761 5586
-                                </span>
-                                <span class="home__information">
-                                    <i class="bx home__icon bx-envelope"></i>zaiabdullah99@gmail.com
-                                </span>
-                                <span class="home__information">
-                                    <i class="bx home__icon bx-map"></i>Surabaya, East Java, Indonesia
-                                </span>
-                            </div>
-                        </div>
+          <section class="cv-block" id="certificates" aria-labelledby="certificates-heading">
+            <h2 id="certificates-heading" class="cv-label">Certificates</h2>
 
-                        <!-- Theme change button -->
-                        <i class="bx bx-moon change-theme" title="Theme" id="theme-button"></i>
+            <ul class="cert-list">
+              <li>
+                <strong>Responsive Web Design</strong>
+                <span>freeCodeCamp · Jun 2021 · <a href="https://bit.ly/3iaTlmm" target="_blank" rel="noopener noreferrer">Credential</a></span>
+              </li>
+              <li>
+                <strong>Git for Beginners</strong>
+                <span>CodePolitan · Jun 2021 · <a href="https://www.codepolitan.com/c/B2GEFH6" target="_blank" rel="noopener noreferrer">Credential</a></span>
+              </li>
+              <li>
+                <strong>Best Graduate, Software Engineering</strong>
+                <span>SMKN 2 Kota Bekasi · Jun 2021 · <a href="https://drive.google.com/file/d/1-NT_gFLvJ_U-6Bq6mO9a3tHIew_hJqSF/view?usp=sharing" target="_blank" rel="noopener noreferrer">Credential</a></span>
+              </li>
+            </ul>
+          </section>
 
-                        <!-- Button to generate and download the pdf. Available for desktop. -->
-                        <i class="bx bx-download generate-pdf" title="Generate PDF" id="resume-button"></i>
-                    </section>          
-                    
-                    <!--========== SOCIAL ==========-->
-                    <section class="social section">
-                        <h2 class="section-title">SOCIAL</h2>
-                        <div class="social__container bd-grid">
-                            <a href="https://linkedin.com/in/yum1k4" target="blank" class="social__link">
-                                <i class="bx social__icon bxl-linkedin-square"></i> @yum1k4
-                            </a>
-                            <a href="https://github.com/yum1k4" target="blank" class="social__link">
-                                <i class="bx social__icon bxl-github"></i> @yum1k4
-                            </a>
-                            <a href="https://yum1k4.github.io/" target="blank" class="social__link">
-                                <i class="bx social__icon bx-planet"></i> yum1k4.github.io
-                            </a>
-                            <a href="https://instagram.com/zaiabdullah_91" target="blank" class="social__link">
-                                <i class="bx social__icon bxl-instagram"></i> @zaiabdullah_91
-                            </a>
-                        </div>
-                    </section>
+          <section class="cv-block" aria-labelledby="languages-heading">
+            <h2 id="languages-heading" class="cv-label">Languages</h2>
+            <p class="compact-line">Indonesian (Native) · English (Working proficiency)</p>
+          </section>
 
-                    <!--========== PROFILE ==========-->
-                    <section class="profile section" id="profile">
-                        <h2 class="section-title">PROFIL</h2>
-                        <p class="profile__description">
-                            <!-- I'm a Web Developer from Indonesia. Detail-oriented, data-oriented and organized 'web developer' with over 1+ year experience designing and developing dynamic web applications, and the ability to work with teams. -->
-                            Detail-oriented, data, and organized 'Web Developer'. Experience in designing and developing dynamic web application/software. Capable of understanding client requirements to add new features or modifications for existing products. Ability to work with the team, and have excellent problem-solving, & interpersonal skills.
-                            <!-- Seorang Web Developer yang berasal dari Indonesia. 'Web Developer' yang berorientasi pada detail, data dan terorganisir dengan pengalaman lebih dari 1 tahun dalam merancang dan mengembangkan aplikasi/dynamic web applications, dan kemampuan untuk bekerja dengan tim. -->
-                        </p>
-                    </section>
-                    
-                    <!--========== EDUCATION ==========-->
-                    <section class="education section" id="education">
-                        <h2 class="section-title">EDUCATION</h2>
-                        <div class="education__container bd-grid">
+          <section class="cv-block" id="references" aria-labelledby="references-heading">
+            <h2 id="references-heading" class="cv-label">References</h2>
+            <ul class="ref-list">
+              <li>
+                <span class="ref-role">Software Engineer</span>
+                <strong>Zetta Septian Nugroho Adhi</strong>
+                <span class="ref-contact">WhatsApp: <a href="tel:+6281299944469">+62 812-9994-4469</a></span>
+              </li>
+              <li>
+                <span class="ref-role">Quality Assurance</span>
+                <strong>Fikri Mulyo Arief</strong>
+                <span class="ref-contact">WhatsApp: <a href="tel:+6285230744292">+62 852-3074-4292</a></span>
+              </li>
+            </ul>
+          </section>
+        </aside>
 
-                            <!-- <div class="education__content">
-                                <div class="education__time">
-                                    <span class="education__rounder"></span>
-                                    <span class="education__line"></span>
-                                </div>
-                                <div class="education__data bd-grid">
-                                    <h3 class="education__title">Primary School</h3>
-                                    <span class="education__studies">SD Islam Cikiwul 3</span>
-                                    <span class="education__year">2009 - 2015</span>
-                                </div>
-                            </div>
+        <!-- Right Column: Experience & Selected Products -->
+        <div class="cv-main-col">
+          <section class="cv-block" id="experience" aria-labelledby="experience-heading">
+            <h2 id="experience-heading" class="cv-label">Experience</h2>
 
-                            <div class="education__content">
-                                <div class="education__time">
-                                    <span class="education__rounder"></span>
-                                    <span class="education__line"></span>
+            <div class="exp-item">
+              <div class="exp-head">
+                <h3>Full-Stack Freelance Engineer &amp; Indie Developer</h3>
+                <span class="exp-date">2025 to Present</span>
+              </div>
+              <p class="exp-org">Freelance &amp; Yumika Software · Indonesia</p>
+              <ul class="exp-points">
+                <li>Delivering end-to-end web applications, REST APIs, database schemas, and containerized deployments (Docker, Nginx, Apache, Redis, CI/CD) for freelance clients and independent builds.</li>
+                <li>Shipping multiple software projects across web and mobile, including offline-first Android apps DompetKu and CamEdit under Yumika Software.</li>
+                <li>Enforcing automated build checks, release verification, and privacy-first architecture with zero ads and zero tracker SDKs.</li>
+              </ul>
+            </div>
 
-                                </div>
-                                <div class="education__data bd-grid">
-                                    <h3 class="education__title">Junior High School</h3>
-                                    <span class="education__studies">Bekasi City 8 State Junior High School</span>
-                                    <span class="education__year">2015 - 2018</span>
-                                </div>
-                            </div> -->
+            <div class="exp-item">
+              <div class="exp-head">
+                <h3>Web Developer</h3>
+                <span class="exp-date">Aug 2021 to Aug 2025</span>
+              </div>
+              <p class="exp-org">PT. Sentra Vidya Utama (SEVIMA) · Indonesia</p>
+              <ul class="exp-points">
+                <li>Engineered and maintained academic information system modules supporting daily operations at more than 700 universities across Indonesia.</li>
+                <li>Built backend workflows, relational SQL queries, and frontend interfaces tuned for long-term data integrity and maintainability.</li>
+                <li>Partnered with product and QA engineers on incident resolution, code reliability, and scheduled production releases.</li>
+              </ul>
+            </div>
 
-                            <div class="education__content">
-                                <div class="education__time">
-                                    <span class="education__rounder"></span>
-                                    <span class="education__line"></span>
+            <div class="exp-item">
+              <div class="exp-head">
+                <h3>Programmer</h3>
+                <span class="exp-date">Apr 2021 to Aug 2021</span>
+              </div>
+              <p class="exp-org">PT. Bangun Kreatif Abadi</p>
+              <ul class="exp-points">
+                <li>Built server-to-client web features and data flows using Node.js and React.</li>
+                <li>Operated and maintained Linux development and runtime environments.</li>
+              </ul>
+            </div>
 
-                                </div>
-                                <div class="education__data bd-grid">
-                                    <h3 class="education__title">Software Engineering</h3>
-                                    <span class="education__studies">Bekasi City 2 Vocational High School</span>
-                                    <span class="education__detail">Graduated on time with a Competency Exam score of 91.29</span>
-                                    <span class="education__year">2018 - 2021</span>
-                                </div>
-                            </div>
+            <div class="exp-item">
+              <div class="exp-head">
+                <h3>Programmer</h3>
+                <span class="exp-date">Jul 2020 to Apr 2021</span>
+              </div>
+              <p class="exp-org">Goodeva Technology</p>
+              <ul class="exp-points">
+                <li>Delivered frontend and backend features and resolved production defects in Laravel 7 applications.</li>
+              </ul>
+            </div>
+          </section>
 
-                            <div class="education__content">
-                                <div class="education__time">
-                                    <span class="education__rounder"></span>
-                                    <!-- <span class="education__line"></span> -->
+          <section class="cv-block" id="projects" aria-labelledby="projects-heading">
+            <h2 id="projects-heading" class="cv-label">Selected Products &amp; Systems</h2>
 
-                                </div>
-                                <div class="education__data bd-grid">
-                                    <h3 class="education__title">Information Systems</h3>
-                                    <span class="education__studies">BINUS UNIVERSITY ONLINE LEARNING</span>
-                                    <span class="education__detail">Waiting for Graduation, final GPA 3.78</span>
-                                    <span class="education__year">2021 - 2025</span>
-                                </div>
-                            </div>
+            <div class="proj-item">
+              <div class="exp-head">
+                <h3>Freelance Web &amp; Custom Applications</h3>
+                <span class="exp-date">Web · Backend · DevOps</span>
+              </div>
+              <p class="proj-desc">Full-stack client web systems, REST APIs, internal management dashboards, and containerized Linux deployments built with Laravel, React, Node.js, PostgreSQL, and Docker.</p>
+            </div>
 
-                        </div>
-                    </section>
+            <div class="proj-item">
+              <div class="exp-head">
+                <h3>DompetKu: Catatan Keuangan</h3>
+                <span class="exp-date"><a href="https://yum1k4.github.io/dompetku/" target="_blank" rel="noopener noreferrer">Landing page</a></span>
+              </div>
+              <p class="proj-desc">Offline-first personal finance Android app built with Flutter, local SQLite, budgets, savings goals, on-device ML Kit OCR, and optional manual Google Drive backup. Zero ads and zero trackers.</p>
+            </div>
 
-
-                    <!--========== SKILLS  ==========-->
-                    <section class="skills pb-custom" id="skills">
-                        <h2 class="section-title">Skills</h2>
-                        <div class="skills__content bd-grid">
-                            <ul class="skills__data">
-                                <li class="skills__name">
-                                    <span class="skills__circle"></span> HTML & CSS
-                                </li>
-                                <li class="skills__name">
-                                    <span class="skills__circle"></span> Bootstrap
-                                </li>
-                                <li class="skills__name">
-                                    <span class="skills__circle"></span> JavaScript
-                                </li>
-                                <li class="skills__name">
-                                    <span class="skills__circle"></span> ReactJs
-                                </li>
-                            </ul>
-
-                            <ul class="skills__data">
-                                <li class="skills__name">
-                                    <span class="skills__circle"></span> CodeIgniter
-                                </li>
-                                <li class="skills__name">
-                                    <span class="skills__circle"></span> Laravel
-                                </li>
-                                <li class="skills__name">
-                                    <span class="skills__circle"></span> Node JS
-                                </li>
-                                <li class="skills__name">
-                                    <span class="skills__circle"></span> MySQL/PostgreSQL
-                                </li>
-                            </ul>
-                        </div>
-                    </section>
-
-                </div>
-
-                <div class="resume__right">
-                    <!--========== EXPERIENCE ==========-->
-                    <section class="experience section" id="experience">
-                        <h2 class="section-title">Experience</h2>
-
-                        <div class="experience__container bd-grid">
-                            <div class="experience__content">
-                                <div class="experience__time">
-                                    <span class="experience__rounder"></span>
-                                    <span class="experience__line"></span>
-                                </div>
-
-                                <div class="experience__data bd-grid">
-                                    <h3 class="experience__title">GRAPHIC DESIGNER</h3>
-                                    <span class="experience__company">Sep 2020 - Feb 2021 | La Mona Clinic</span>
-                                    <p class="experience__description">
-                                        Responsible for creating aesthetically pleasing images accompanying written text using Illustrator and Photoshop applications. More or less also handle Marketing / Ads using Facebook Ads.
-                                        <!-- Bertanggung jawab untuk membuat gambar yang menyenangkan secara estetika yang menyertai teks tertulis menggunakan aplikasi Illustrator dan Photoshop. Sedikit banyak juga menangani Marketing/Iklan menggunakan Facebook Ads. -->
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="experience__content">
-                                <div class="experience__time">
-                                    <span class="experience__rounder"></span>
-                                    <span class="experience__line"></span>
-                                </div>
-
-                                <div class="experience__data bd-grid">
-                                    <h3 class="experience__title">PROGRAMMER</h3>
-                                    <span class="experience__company">Jul 2020 - Apr 2021 | Goodeva Technology</span>
-                                    <p class="experience__description">
-                                        Training as well as working on 'real projects' using the Laravel 7 Framework. Doing FrontEnd and BackEnd tasks and debugging.
-                                        <!-- Pelatihan sekaligus mengerjakan 'real project' menggunakan Framework Laravel 7. Mengerjakan task-task dan debugging FrontEnd serta BackEnd.  -->
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="experience__content">
-                                <div class="experience__time">
-                                    <span class="experience__rounder"></span>
-                                    <span class="experience__line"></span>
-                                </div>
-
-                                <div class="experience__data bd-grid">
-                                    <h3 class="experience__title">PROGRAMMER</h3>
-                                    <span class="experience__company">Apr 2021 - Aug 2021 | PT. Bangun Kreatif Abadi </span>
-                                    <p class="experience__description">
-                                        Responsible for managing data exchange between servers and users using JavaScript Frameworks such as NodeJS and ReactJS and starting to learn to use Linux OS.
-                                        <!-- Bertanggung jawab untuk mengelola pertukaran data antara server dan pengguna menggunakan JavaScript Framework seperti NodeJS dan ReactJS serta mulai belajar menggunakan OS Linux. -->
-                                    </p>
-                                </div>
-                            </div>
-                            <div class="experience__content">
-                                <div class="experience__time">
-                                    <span class="experience__rounder"></span>
-                                    <!-- <span class="experience__line"></span> -->
-                                </div>
-
-                                <div class="experience__data bd-grid">
-                                    <h3 class="experience__title">WEB DEVELOPER</h3>
-                                    <span class="experience__company">Aug 2021 - Aug 2025 | PT. Sentra Vidya Utama </span>
-                                    <p class="experience__description">
-                                        Developing an academic information system application website for universities, which is used by 700+ universities throughout Indonesia.
-                                        <!-- Mendevelop website aplikasi sistem informasi akademik untuk perguruan tinggi, yang dipakai sebanyak 700+ perguruan tinggi di seluruh indonesia. -->
-                                    </p>
-                                </div>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!--========== CERTIFICATES ==========-->
-                    <section class="certificate section" id="certificates">
-                        <h2 class="section-title">Certificates</h2>
-
-                        <div class="certificate__container bd-grid">
-                            <div class="certificate__content">
-                                <h3 class="certificate__title">
-                                    Responsive Web Design <span class="certificate__subtitle">- Issued, 1 Jun 2021</span>
-                                </h3>
-                                <p class="certificate__decription">
-                                    <a target="blank" href="https://freecodecamp.org" target="blank">Free Code Camp</a>
-                                </p>
-                                <p class="certificate__description">
-                                    Check it out here: <a target="blank" href="https://bit.ly/3iaTlmm">bit.ly/3iaTlmm</a>
-                                </p>
-                            </div>
-                            <div class="certificate__content">
-                                <h3 class="certificate__title">
-                                    Git For Beginners <span class="certificate__subtitle">- Issued, 5 Jun 2021</span>
-                                </h3>
-                                <p class="certificate__decription">
-                                    <a target="blank" href="https://codepolitan.com" target="blank">CodePolitan</a>
-                                </p>
-                                <p class="certificate__description">
-                                    Check it out here: <a target="blank" href="https://www.codepolitan.com/c/B2GEFH6">codepolitan.com/c/B2GEFH6</a>
-                                </p>
-                            </div>
-                            <div class="certificate__content">
-                                <h3 class="certificate__title">
-                                    <!-- Award Certificate from the Student Council -->
-                                    Best Graduate Student in Software Engineering <span class="certificate__subtitle">- Issued, 16 Jun 2021</span>
-                                </h3>
-                                <p class="certificate__decription">
-                                    <a href="https://smkn2kotabekasi.sch.id/" target="blank">Bekasi City 2 Vocational High School</a>
-                                    <!-- Awarded as Chair of the Section for Religion for the period 2020/2021, for his dedication as the Student Council of the Bekasi City 2 Vocational High School who has completed his duties well. <i>(softcopy)</i> -->
-                                    <!-- Diberikan sebagai Ketua Seksi Bidang Kerohanian periode 2020/2021, atas pengabdiannya sebagai Pengurus OSIS SMK Negeri 2 Kota Bekasi yang telah menyelesaikan tugasnya dengan baik. <i>(softcopy)</i> -->
-                                </p>
-                                <p class="certificate__description">
-                                    Check it out here: <a target="blank" href="https://drive.google.com/file/d/1-NT_gFLvJ_U-6Bq6mO9a3tHIew_hJqSF/view?usp=sharing">gdrive/view</a>
-                                </p>
-                            </div>
-                            <div class="certificate__content">
-                                <p class="certificate__description">
-                                    And many more, check at: <a target="blank" href="https://yum1k4.github.io/#about">Portfolio</a> or <a target="blank" href="https://linkedin.com/in/yum1k4">LinkedIn</a>
-                                </p>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!--========== REFERENCES ==========-->
-                    <section class="references section" id="references">
-                        <h2 class="section-title">References</h2>
-
-                        <div class="references__container bd-grid">
-                            <!-- <div class="references__content bd-grid">
-                                <span class="references__subtitle">My Sister</span>
-                                <h3 class="references__title">Napsiah Hernawati</h3>
-                                <ul class="references__contact">
-                                    <li>WhatsApp: +62 812-8530-7911</li>
-                                    <li>Email: ~</li>
-                                </ul>
-                            </div> -->
-                            <div class="references__content bd-grid">
-                                <span class="references__subtitle">Software Engineer</span>
-                                <h3 class="references__title">Zetta Septian Nugroho Adhi</h3>
-                                <ul class="references__contact">
-                                    <li>WhatsApp: +62 812-9994-4469</li>
-                                    <!-- <li>Email: ~</li> -->
-                                </ul>
-                            </div>
-                            <div class="references__content bd-grid">
-                                <span class="references__subtitle">Quality Assurance</span>
-                                <h3 class="references__title">Fikri Mulyo Arief</h3>
-                                <ul class="references__contact">
-                                    <li>WhatsApp: +62 852-3074-4292</li>
-                                    <!-- <li>Email: ~</li> -->
-                                </ul>
-                            </div>
-                        </div>
-                    </section>
-
-                    <!--========== LANGUAGES ==========-->
-                    <!-- <section class="languages section">
-                        <h2 class="section-title">Languagues</h2>
-                        <div class="languages__container">
-                            <ul class="languages__content bd-grid">
-                                <li class="languages__name">
-                                    <span class="languages__circle"></span> Bahasa Indonesia
-                                </li>
-                                <li class="languages__name">
-                                    <span class="languages__circle"></span> Bahasa Sunda
-                                </li>
-                                <li class="languages__name">
-                                    <span class="languages__circle"></span> English
-                                </li>
-                            </ul>
-                        </div>
-                    </section> -->
-                    
-                    <!--========== INTERESTS ==========-->
-                    <section class="interests pb-custom">
-                        <h2 class="section-title">Interested</h2>
-
-                        <div class="interests__container bd-grid">
-                            <div class="interests__content">
-                                <i class="bx interests__icon bx-code-alt"></i>
-                                <span class="interests__name">Coding</span>
-                            </div>
-
-                            <div class="interests__content">
-                                <i class="bx interests__icon bx-headphone"></i>
-                                <span class="interests__name">Music</span>
-                            </div>
-
-                            <!-- <div class="interests__content">
-                                <i class="bx interests__icon bx-book"></i>
-                                <span class="interests__name">Read</span>
-                            </div> -->
-
-                            <div class="interests__content">
-                                <i class="bx interests__icon bxl-youtube"></i>
-                                <span class="interests__name">YouTube</span>
-                            </div>
-
-                            <div class="interests__content">
-                                <i class="bx interests__icon bxs-cube-alt"></i>
-                                <span class="interests__name">Rubic</span>
-                            </div>
-
-                            <div class="interests__content">
-                              <i class="bx interests__icon bx-dumbbell"></i>
-                              <span class="interests__name">Fitness</span>
-                            </div>
-
-                            <!-- <div class="interests__content">
-                                <i class="bx interests__icon bx-cookie"></i>
-                                <span class="interests__name">Snack</span>
-                            </div>
-
-                            <div class="interests__content">
-                                <i class="bx interests__icon bx-news"></i>
-                                <span class="interests__name">News</span>
-                            </div> -->
-                        </div>
-                    </section>
-                </div>
-            </div>        
-        </main>
-
-        <!--========== SCROLL TOP ==========-->
-        <a href="#" class="scrolltop" id="scroll-top">
-            <i class="bx bx-up-arrow-alt scrolltop__icon"></i>
-        </a>
-
-        <!--========== HTML2PDF ==========-->
-<!--        <script src="assets/js/html2pdf.bundle.min.js"></script>-->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" integrity="sha512-GsLlZN/3F2ErC5ifS5QtgpiJtWd43JWSuIgh7mbzZ8zBps+dvLusV+eNQATqgA/HdeKFVgA5v3S/cIrLF7QnIg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
-
-        <!--========== MAIN JS ==========-->
-        <script src="assets/js/main.js"></script>
-    </body>
+            <div class="proj-item">
+              <div class="exp-head">
+                <h3>CamEdit: PDF Scanner &amp; OCR</h3>
+                <span class="exp-date"><a href="https://yum1k4.github.io/camedit-privacy.html" target="_blank" rel="noopener noreferrer">Privacy policy</a></span>
+              </div>
+              <p class="proj-desc">Lightweight offline Android document scanner and PDF utility featuring on-device text recognition without mandatory user accounts.</p>
+            </div>
+          </section>
+        </div>
+      </div>
+    </article>
+  </main>
+</body>
 </html>
